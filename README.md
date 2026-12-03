@@ -1,6 +1,6 @@
 # GeoMarks
 
-An Android app to display survey markers.
+An Android app to display survey markers. The backend for the app is at [Narlotl/geomarks_backend](https://github.com/Narlotl/geomarks_backend/).
 
 ## Installation
 
@@ -15,4 +15,5 @@ Survey marker and image data is from the [National Geodetic Survey](https://geod
 - Marker popup with information and images
 - Light/dark theme
 - Recenter button to focus on where you are
-- Tap the map or search to go somewhere else
+- Hold the map or search to go somewhere else
+- Tracks user submissions
